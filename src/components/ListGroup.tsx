@@ -1,6 +1,6 @@
 function ListGroup() {
     const items = [
-        'new yourk',
+        'new york',
         'san Francisco',
         'tokyo',
         'london',
